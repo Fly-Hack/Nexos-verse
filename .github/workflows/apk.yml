@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o '*.zip'
+      - run: unzip -o Nexo-0.2.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -16,5 +16,5 @@ jobs:
       - run: gradle assembleDebug
       - uses: actions/upload-artifact@v4
         with:
-          name: nexo-apk
+          name: nexo-v02
           path: app/build/outputs/apk/debug/app-debug.apk
